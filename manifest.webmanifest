@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "Reema & Malak World",
+  "short_name": "Reema & Malak",
+  "description": "An offline garden game: grow plants, look after animals, fish, solve puzzles and run a pets café.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#8fd3ef",
+  "theme_color": "#6bb255",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
